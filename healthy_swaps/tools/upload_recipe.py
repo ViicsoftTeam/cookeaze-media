@@ -54,7 +54,7 @@ def main():
     for r in (js.get('data') or {}).get('results', []) if isinstance(js.get('data'), dict) else []:
         if r.get('name', '').strip().lower() == R['name'].strip().lower(): existing = r['id']
     if existing and not a.update:
-        print(json.dumps({'status': 'exists', 'id': existing, 'link': f"{WEB[a.env]}/recipes/{existing}"})); return
+        print(json.dumps({'status': 'exists', 'id': existing, 'link': f"{WEB[a.env]}/recipe/{existing}"})); return
     if a.dry_run: print(json.dumps({'status': 'dry-run-ok', 'name': R['name'], 'would': 'update' if existing else 'create'})); return
     import os
     env = {k: os.environ[k] for k in ('COOKEAZE_EMAIL', 'COOKEAZE_PASSWORD') if os.environ.get(k)}
@@ -69,7 +69,7 @@ def main():
     # read it back and check ingredients and steps landed
     st2, back = call('GET', f'{base}/recipes/{rid}/')
     b = back.get('data', back)
-    print(json.dumps({'status': 'updated' if existing else 'created', 'id': rid, 'link': f"{WEB[a.env]}/recipes/{rid}",
+    print(json.dumps({'status': 'updated' if existing else 'created', 'id': rid, 'link': f"{WEB[a.env]}/recipe/{rid}",
                       'ingredients': len(b.get('ingredients', [])), 'steps': len(b.get('steps', []))}))
 
 if __name__ == '__main__': main()
