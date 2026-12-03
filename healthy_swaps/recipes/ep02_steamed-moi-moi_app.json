@@ -1,0 +1,129 @@
+{
+ "name": "Healthy Steamed Moi Moi",
+ "description": "A lighter swap for fried akara: the same peeled beans, blended and steamed instead of deep-fried, with just 1 tablespoon of oil and extra egg and carrots inside. Soft, tasty and filling.",
+ "category": [
+  "Nigerian Cuisine",
+  "Breakfast",
+  "Lunch",
+  "Side dishes"
+ ],
+ "image_url": "https://raw.githubusercontent.com/ViicsoftTeam/cookeaze-media/097ecfa8893d3960e59222f83ab4af119674a807/healthy_swaps/ep02_steamed-moi-moi_photo.jpg",
+ "total_time": 75,
+ "prep_time_minutes": 25,
+ "cook_time_minutes": 50,
+ "servings": 4,
+ "calories": "About 280 kcal per serving",
+ "country": "Nigeria",
+ "isExclusive": false,
+ "total_estimated_cost": "Approx. NGN 5,500 (serves 4)",
+ "notes_warnings": "Peel the beans well, or the moi moi will be gritty and dark. Keep the water in the pot below the bowls and top it up with hot water so the pot does not dry out. Crayfish is a shellfish and the recipe has egg: leave them out if you are allergic.",
+ "serving_suggestions": "Enjoy on its own for breakfast, or with pap (ogi) sweetened with banana, a light jollof, or a fresh salad.",
+ "ingredients_data": [
+  {
+   "name": "Peeled beans (black-eyed or brown beans)",
+   "quantity": "2",
+   "unit": "cups"
+  },
+  {
+   "name": "Red bell peppers (tatashe)",
+   "quantity": "2",
+   "unit": "medium"
+  },
+  {
+   "name": "Scotch bonnet pepper (ata rodo)",
+   "quantity": "1",
+   "unit": "small"
+  },
+  {
+   "name": "Onion",
+   "quantity": "1",
+   "unit": "medium"
+  },
+  {
+   "name": "Ground crayfish",
+   "quantity": "2",
+   "unit": "tbsp"
+  },
+  {
+   "name": "Vegetable oil",
+   "quantity": "1",
+   "unit": "tbsp"
+  },
+  {
+   "name": "Boiled eggs, sliced",
+   "quantity": "2",
+   "unit": "pieces"
+  },
+  {
+   "name": "Carrot, finely diced",
+   "quantity": "1",
+   "unit": "medium"
+  },
+  {
+   "name": "Warm water",
+   "quantity": "1",
+   "unit": "cup"
+  },
+  {
+   "name": "Salt",
+   "quantity": "1/2",
+   "unit": "tsp"
+  },
+  {
+   "name": "Moi moi leaves, foil cups or small heatproof bowls",
+   "quantity": "8",
+   "unit": "pieces"
+  }
+ ],
+ "steps_data": [
+  {
+   "step_number": 1,
+   "description": "Soak the beans in water for 10 minutes, then rub them between your palms to remove the skins. Rinse until only the white beans remain.",
+   "duration": 15,
+   "step_type": "prep",
+   "what_to_look_out_for": "No dark skins left: they make the moi moi gritty and grey."
+  },
+  {
+   "step_number": 2,
+   "description": "Blend the peeled beans with the red bell peppers, scotch bonnet, onion and about 1 cup of warm water until very smooth.",
+   "duration": 5,
+   "step_type": "prep",
+   "what_to_look_out_for": "A thick, smooth batter that drops slowly from a spoon. Add water a little at a time."
+  },
+  {
+   "step_number": 3,
+   "description": "Pour the batter into a bowl. Stir in the crayfish, 1 tbsp oil, salt and the diced carrot. Whisk for 2 minutes to add air.",
+   "duration": 5,
+   "step_type": "prep",
+   "what_to_look_out_for": "Taste a little and adjust the salt now; you cannot fix it after steaming."
+  },
+  {
+   "step_number": 4,
+   "description": "Put a few egg slices in each leaf, foil cup or bowl, then pour in the batter until each is about two-thirds full. Fold or cover tightly.",
+   "duration": 5,
+   "step_type": "prep",
+   "what_to_look_out_for": "Leave room at the top: moi moi rises a little as it cooks."
+  },
+  {
+   "step_number": 5,
+   "description": "Place a rack or a few leaves in the bottom of a pot, add hot water to about 3 cm, arrange the moi moi on top and cover the pot.",
+   "duration": 5,
+   "step_type": "cook",
+   "what_to_look_out_for": "The water should not touch the open tops of the cups."
+  },
+  {
+   "step_number": 6,
+   "description": "Steam on medium heat for 45 minutes, topping up with hot water if needed.",
+   "duration": 45,
+   "step_type": "cook",
+   "what_to_look_out_for": "A knife pushed into the centre comes out clean and the moi moi is firm."
+  },
+  {
+   "step_number": 7,
+   "description": "Let it rest for 5 minutes, then unwrap and serve warm.",
+   "duration": 5,
+   "step_type": "cook",
+   "what_to_look_out_for": "Resting helps it set so it slices neatly."
+  }
+ ]
+}
