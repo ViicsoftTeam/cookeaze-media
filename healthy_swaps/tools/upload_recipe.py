@@ -27,9 +27,17 @@ def call(method, url, body=None, token=None):
         except Exception: return e.code, {'raw': txt[:800]}
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('recipe'); ap.add_argument('--env', choices=BASES, required=True)
-    ap.add_argument('--creds', default='', help='env file; COOKEAZE_EMAIL/COOKEAZE_PASSWORD environment variables win if set'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--update', action='store_true', help='if a recipe with this name exists, overwrite it (PATCH) instead of skipping'); a = ap.parse_args()
-    R = json.load(open(a.recipe)); base = BASES[a.env]
+    ap = argparse.ArgumentParser(); ap.add_argument('recipe', nargs='?', default=''); ap.add_argument('--env', choices=BASES, required=True)
+    ap.add_argument('--creds', default='', help='env file; COOKEAZE_EMAIL/COOKEAZE_PASSWORD environment variables win if set'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--check-login', action='store_true', help='only log in and report ok/failed (no recipe needed)'); ap.add_argument('--update', action='store_true', help='if a recipe with this name exists, overwrite it (PATCH) instead of skipping'); a = ap.parse_args()
+    base = BASES[a.env]
+    if a.check_login:
+        import os
+        env = {k: os.environ[k] for k in ('COOKEAZE_EMAIL', 'COOKEAZE_PASSWORD') if os.environ.get(k)}
+        if len(env) < 2: env = dict(l.strip().split('=', 1) for l in open(a.creds) if '=' in l and not l.startswith('#'))
+        st, js = call('POST', base + '/token/', {'email': env['COOKEAZE_EMAIL'], 'password': env['COOKEAZE_PASSWORD']})
+        ok = bool(js.get('access') or (js.get('data') or {}).get('access'))
+        print(json.dumps({'status': 'login-ok' if ok else 'login-failed', 'code': st})); sys.exit(0 if ok else 1)
+    R = json.load(open(a.recipe))
     # The live MySQL columns are not utf8mb4 (2026-12-03: '₦' in total_estimated_cost gave a 500).
     # Write Naira as 'NGN' and drop any character outside plain Latin-1 so inserts never fail.
     def clean(v):
