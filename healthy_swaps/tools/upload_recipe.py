@@ -28,8 +28,16 @@ def call(method, url, body=None, token=None):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('recipe'); ap.add_argument('--env', choices=BASES, required=True)
-    ap.add_argument('--creds', required=True); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--update', action='store_true', help='if a recipe with this name exists, overwrite it (PATCH) instead of skipping'); a = ap.parse_args()
+    ap.add_argument('--creds', default='', help='env file; COOKEAZE_EMAIL/COOKEAZE_PASSWORD environment variables win if set'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--update', action='store_true', help='if a recipe with this name exists, overwrite it (PATCH) instead of skipping'); a = ap.parse_args()
     R = json.load(open(a.recipe)); base = BASES[a.env]
+    # The live MySQL columns are not utf8mb4 (2026-12-03: '₦' in total_estimated_cost gave a 500).
+    # Write Naira as 'NGN' and drop any character outside plain Latin-1 so inserts never fail.
+    def clean(v):
+        if isinstance(v, str): return ''.join(c for c in v.replace('₦', 'NGN ').replace('  ', ' ').replace('’', "'").replace('–', '-').replace('—', '-') if ord(c) < 256)
+        if isinstance(v, list): return [clean(x) for x in v]
+        if isinstance(v, dict): return {k: clean(x) for k, x in v.items()}
+        return v
+    R = clean(R)
     assert R.get('image_url', '').startswith('https://'), 'image_url must be a public https URL'
     for k in ('name', 'description', 'total_time', 'servings', 'ingredients_data', 'steps_data'): assert R.get(k), 'missing ' + k
     # duplicate check (public list)
@@ -40,7 +48,9 @@ def main():
     if existing and not a.update:
         print(json.dumps({'status': 'exists', 'id': existing, 'link': f"{WEB[a.env]}/recipes/{existing}"})); return
     if a.dry_run: print(json.dumps({'status': 'dry-run-ok', 'name': R['name'], 'would': 'update' if existing else 'create'})); return
-    env = dict(l.strip().split('=', 1) for l in open(a.creds) if '=' in l and not l.startswith('#'))
+    import os
+    env = {k: os.environ[k] for k in ('COOKEAZE_EMAIL', 'COOKEAZE_PASSWORD') if os.environ.get(k)}
+    if len(env) < 2: env = dict(l.strip().split('=', 1) for l in open(a.creds) if '=' in l and not l.startswith('#'))
     st, js = call('POST', base + '/token/', {'email': env['COOKEAZE_EMAIL'], 'password': env['COOKEAZE_PASSWORD']})
     tok = js.get('access') or (js.get('data') or {}).get('access')
     if not tok: print(json.dumps({'status': 'login-failed', 'code': st})); sys.exit(1)
