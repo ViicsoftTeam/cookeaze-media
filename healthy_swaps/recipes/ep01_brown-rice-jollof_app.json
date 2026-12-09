@@ -1,0 +1,151 @@
+{
+ "name": "Healthy Brown Rice Jollof",
+ "description": "Party jollof made lighter with three smart swaps: brown rice for more fibre, just 2 tablespoons of oil instead of a full cup, and crayfish with herbs instead of stock cubes for less salt. Still smoky, still tasty.",
+ "category": [
+  "Nigerian Cuisine",
+  "Main Course",
+  "Lunch",
+  "Dinner"
+ ],
+ "image_url": "https://raw.githubusercontent.com/ViicsoftTeam/cookeaze-media/3468e4352235577a4f9ecf2591ecac1955cc1500/healthy_swaps/ep01_brown-rice-jollof_photo.jpg",
+ "total_time": 75,
+ "prep_time_minutes": 10,
+ "cook_time_minutes": 65,
+ "servings": 4,
+ "calories": "About 600 kcal per serving",
+ "country": "Nigeria",
+ "isExclusive": false,
+ "total_estimated_cost": "Approx. NGN 8,000 (serves 4)",
+ "notes_warnings": "Brown rice needs more water and more time than white rice. If the pot dries before the rice is soft, add a little hot water and keep the heat low so the bottom does not burn. Crayfish is a shellfish: leave it out if you are allergic.",
+ "serving_suggestions": "Serve with grilled or baked chicken or fish and a fresh salad or steamed vegetables. Grilled plantain keeps the plate light.",
+ "ingredients_data": [
+  {
+   "name": "Brown rice",
+   "quantity": "3",
+   "unit": "cups"
+  },
+  {
+   "name": "Plum tomatoes",
+   "quantity": "5",
+   "unit": "medium"
+  },
+  {
+   "name": "Red bell peppers (tatashe)",
+   "quantity": "3",
+   "unit": "medium"
+  },
+  {
+   "name": "Scotch bonnet pepper (ata rodo)",
+   "quantity": "1",
+   "unit": "piece"
+  },
+  {
+   "name": "Onions",
+   "quantity": "2",
+   "unit": "medium"
+  },
+  {
+   "name": "Garlic",
+   "quantity": "2",
+   "unit": "cloves"
+  },
+  {
+   "name": "Fresh ginger",
+   "quantity": "1",
+   "unit": "thumb"
+  },
+  {
+   "name": "Vegetable oil",
+   "quantity": "2",
+   "unit": "tbsp"
+  },
+  {
+   "name": "Ground crayfish",
+   "quantity": "2",
+   "unit": "tbsp"
+  },
+  {
+   "name": "Dried thyme",
+   "quantity": "1",
+   "unit": "tsp"
+  },
+  {
+   "name": "Curry powder",
+   "quantity": "1",
+   "unit": "tsp"
+  },
+  {
+   "name": "Bay leaves",
+   "quantity": "2",
+   "unit": "leaves"
+  },
+  {
+   "name": "Salt",
+   "quantity": "1/2",
+   "unit": "tsp"
+  },
+  {
+   "name": "Water or unsalted homemade stock",
+   "quantity": "4",
+   "unit": "cups"
+  }
+ ],
+ "steps_data": [
+  {
+   "step_number": 1,
+   "description": "Rinse the brown rice in warm water until the water runs clear. Drain and set aside.",
+   "duration": 5,
+   "step_type": "prep",
+   "what_to_look_out_for": "Soaking the rinsed rice for 30 minutes is optional but makes it cook faster."
+  },
+  {
+   "step_number": 2,
+   "description": "Blend the tomatoes, red bell peppers, scotch bonnet, 1 onion, garlic and ginger with 1/2 cup of water until smooth. Slice the second onion.",
+   "duration": 5,
+   "step_type": "prep",
+   "what_to_look_out_for": "A smooth blend with no big pieces."
+  },
+  {
+   "step_number": 3,
+   "description": "Heat 2 tbsp of oil in a heavy pot on medium heat. Fry the sliced onion for 2 minutes until soft.",
+   "duration": 3,
+   "step_type": "cook",
+   "what_to_look_out_for": "Soft, shiny onions. Do not let them burn."
+  },
+  {
+   "step_number": 4,
+   "description": "Pour in the pepper blend and fry uncovered, stirring often, until thick and reduced by about half.",
+   "duration": 15,
+   "step_type": "cook",
+   "what_to_look_out_for": "The sauce turns darker red and the raw tomato smell is gone."
+  },
+  {
+   "step_number": 5,
+   "description": "Stir in the ground crayfish, thyme, curry powder, bay leaves and 1/2 tsp salt. No stock cubes needed.",
+   "duration": 2,
+   "step_type": "cook",
+   "what_to_look_out_for": "Taste the sauce. Add salt only a pinch at a time."
+  },
+  {
+   "step_number": 6,
+   "description": "Add the rice and 3 cups of water or unsalted stock. Stir once and level the rice so the liquid just covers it.",
+   "duration": 2,
+   "step_type": "cook",
+   "what_to_look_out_for": "The liquid should sit about 1 cm above the rice."
+  },
+  {
+   "step_number": 7,
+   "description": "Cover tightly and cook on low heat for 40 to 45 minutes, until the rice is soft. Add a splash of hot water if it dries out before it is done.",
+   "duration": 40,
+   "step_type": "cook",
+   "what_to_look_out_for": "Soft grains with a slight bite and no liquid left. Avoid stirring too often."
+  },
+  {
+   "step_number": 8,
+   "description": "Turn off the heat and leave covered for 5 minutes. Remove the bay leaves, fluff and serve.",
+   "duration": 5,
+   "step_type": "cook",
+   "what_to_look_out_for": "Smoky bits at the bottom are fine. Burnt is not."
+  }
+ ]
+}
